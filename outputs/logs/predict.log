@@ -1,0 +1,40 @@
+[2026-05-13 12:26:18] [INFO] 저장된 모델이 없어 자동 학습을 시작합니다…
+[2026-05-13 12:58:51] [INFO] Accuracy : 0.8418
+[2026-05-13 12:58:51] [INFO] Precision: 0.7870
+[2026-05-13 12:58:51] [INFO] Recall   : 0.7211
+[2026-05-13 12:58:51] [INFO] F1-score : 0.7526
+[2026-05-13 12:58:51] [INFO] 
+              precision    recall  f1-score   support
+
+      Normal       0.87      0.90      0.88       501
+    Abnormal       0.79      0.72      0.75       251
+
+    accuracy                           0.84       752
+   macro avg       0.83      0.81      0.82       752
+weighted avg       0.84      0.84      0.84       752
+
+[2026-05-13 12:58:52] [INFO] Confusion matrix 저장: /Users/hyunho/Desktop/face_vision/stroke-ai-gui/outputs/confusion_matrix/cm_20260513_125851.png
+[2026-05-13 12:58:52] [INFO] Feature importance 저장: /Users/hyunho/Desktop/face_vision/stroke-ai-gui/outputs/feature_importance/fi_20260513_125851.png
+[2026-05-13 12:58:52] [INFO] 모델 저장: /Users/hyunho/Desktop/face_vision/stroke-ai-gui/models/xgb_model.joblib
+[2026-05-13 12:58:52] [INFO] 스케일러 저장: /Users/hyunho/Desktop/face_vision/stroke-ai-gui/models/scaler.joblib
+[2026-05-13 13:02:05] [INFO] 모델과 스케일러를 로드했습니다.
+[2026-05-13 13:03:49] [INFO] 모델과 스케일러를 로드했습니다.
+[2026-05-13 13:05:24] [INFO] Accuracy : 0.8418
+[2026-05-13 13:05:24] [INFO] Precision: 0.7870
+[2026-05-13 13:05:24] [INFO] Recall   : 0.7211
+[2026-05-13 13:05:24] [INFO] F1-score : 0.7526
+[2026-05-13 13:05:24] [INFO] 
+              precision    recall  f1-score   support
+
+      Normal       0.87      0.90      0.88       501
+    Abnormal       0.79      0.72      0.75       251
+
+    accuracy                           0.84       752
+   macro avg       0.83      0.81      0.82       752
+weighted avg       0.84      0.84      0.84       752
+
+[2026-05-13 13:14:03] [INFO] 모델과 스케일러를 로드했습니다.
+[2026-05-13 14:33:31] [INFO] 모델과 스케일러를 로드했습니다.
+[2026-05-14 16:42:34] [INFO] 모델과 스케일러를 로드했습니다.
+[2026-06-11 13:24:57] [INFO] 모델과 스케일러를 로드했습니다.
+[2026-06-11 13:38:34] [INFO] 모델과 스케일러를 로드했습니다.
